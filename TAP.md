@@ -74,7 +74,20 @@ Um portfólio profissional é essencial para desenvolvedores, designers e profis
 
 > Fluxo de Caixa do Projeto
 
-1. Desenvolvedor Full-Stack: 40 horas
+1. Levantamento de Requisitos
+2. Design
+3. Modelagem do Banco
 
+ - Desenvolverdor Full-Stack: 40hr
+ - Total de Horas: 40 hr
+ - Custo: R$ 0 (Projeto Individual)
+
+> Recursos Técnicos:
+
+  - Hospedagem: GitHub Pages (Gratuito)
+
+  - Domínio: Opcional (Gratuito com GitHub Pages)
+
+  - Ferramentas: VS Code, Git (Gratuitas)
 
 
