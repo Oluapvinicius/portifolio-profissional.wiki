@@ -65,6 +65,16 @@ Um portfólio profissional é essencial para desenvolvedores, designers e profis
 
 | Risco | Probabilidade | Mitigação |
 |--------|------|-------|
-| Paulo | Full-Stack | Junior |
+|Atraso na finalização do design | Baixa | Usar templates como base |
+|Dificuldade com responsividade|Média|Testar continuamente em diferentes dispositivos|
+|Falta de conteúdo para preenchimento|Baixa|Preparar conteúdo antecipadamente|
+|Problemas com deploy ou hospedagem|Baixa|Documentar |
+|Baixa performance da página|Média|Otimizar imagens e código|
+
+
+> Fluxo de Caixa do Projeto
+
+1. Desenvolvedor Full-Stack: 40 horas
+
 
 
